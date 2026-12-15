@@ -509,7 +509,6 @@ function EditableComments({ slug, comments }: { slug: string; comments: Array<{ 
           <div key={comment.id} className="rounded-[1.3rem] border border-[var(--slot4-border)] bg-[var(--slot4-surface-bg)] p-4">
             <div className="flex items-center justify-between gap-4">
               <p className="text-sm font-black text-[var(--slot4-page-text)]">{comment.name}</p>
-              <p className="text-xs font-bold text-[var(--slot4-muted-text)]">{comment.createdAt ? new Date(comment.createdAt).toLocaleDateString() : ''}</p>
             </div>
             <p className="mt-2 text-sm leading-7 text-[var(--slot4-page-text)]/72">{comment.comment}</p>
           </div>
